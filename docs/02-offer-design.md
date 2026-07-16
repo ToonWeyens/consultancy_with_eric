@@ -27,6 +27,18 @@ Two wedge audiences where the founder pairing is unfair advantage:
 | 4 | **Fractional AI advisor** | Retainer, 2–4 days/month | **€3,000–6,000/month** | Continuity revenue; standing seat at the client's table = deepest pain visibility |
 | 5 | **AI-Literacy Compliance Pack** (attach-on) | Documentation + certificates + curriculum mapped to EU AI Act Art. 4 | **+€1,500–2,500** per engagement | Turns training from "nice" into "auditable compliance evidence" for HR/legal buyers |
 
+### Market anchors (benchmarked July 2026 — full sourced tables in `01-validation-report.md`)
+
+- In-company AI training at specialist bureaus: **€1,500–3,000 per group-day** (some at €2,950/dagdeel–€4,250/day for ≤12 people). Your €3.5–5k half-day sits above this band — justified only by the C-level room, two senior instructors, custom demos on client documents, and the compliance pack. Expect procurement to anchor low; sell per-seat: €4,250 for a 10-person leadership team is ~€425/seat vs. €2,995–4,050/seat at Nyenrode/TIAS/RSM.
+- Business-school exec AI programs: Nyenrode collegereeks €2,995 pp; TIAS masterclass €4,050 pp (3 days); RSM €3,600 pp; VU Managing AI €11,500 pp; NCD "AI for Leaders and Governance" €1,650–1,950 pp. These validate the *price expectation* at the exec tier — and their open-enrollment, generic format is exactly what in-company customization beats.
+- Commodity floor: open workshops €200–600 pp/half-day; 1-day "AI voor managers" €849–1,795 pp; e-learning AI literacy €50–180 pp; PwC blended AI-literacy €495 pp; free vendor academies (OpenAI, Anthropic, Microsoft, Google) at €0. **Do not compete here.**
+- Productized discovery in NL: AI-readiness scans €2,500–7,500; AI-strategy workshops €5,000–15,000; fractional AI leadership €1,100–2,200/day (€8,800–17,600/month at 2–3 days/wk). Your Sprint at €15–25k must therefore be scoped visibly bigger than a "scan" (stakeholder interviews + workflow audit + costed portfolio + build/buy roadmap), or priced €12–18k initially.
+- Competitive shakeout: Growth Tribe (bankrupt Dec 2024, absorbed by Beeckestijn), Techionista (ceased), Codaisseur (bankrupt 2022). The consumer-bootcamp era is over; surviving demand is B2B in-company — which is where this offer ladder lives.
+
+### Subsidy lever (MKB segment) — read the fine print
+
+The **SLIM-regeling** (60%, up to €24,999 per MKB application; 2026 windows April and 10 Aug–7 Sep) does **not** reimburse course fees — "opleidingskosten en verletkosten zijn niet subsidiabel". What it *does* fund: an L&D scan/opleidingsplan, and initiatives that create learning **methods and structures** (e.g. setting up a company AI-academy) — **including external consultant costs for designing them**. The play is therefore: sell "design of your AI learning program / AI-academy setup + leadership kickoff" (SLIM-fundable) rather than "buy our course" (not fundable), and offer application support in the sale. Adjacent levers: **O&O-fondsen** (sector funds; e.g. Ontwikkelvoucher Metaal & Techniek pays €1,500/employee explicitly usable for AI training), and the separate **SLIM-scholingssubsidie** (does pay course fees, but only for recognized ontwikkelpaden in crucial sectors incl. ICT — generic exec AI training unlikely to qualify). Check the client's sector fund in every MKB sale; never claim "60% subsidy on our training" — competitors doing that are misreading the regulation, and buyers' guides are starting to call it out.
+
 Design rules:
 - **Fixed prices, never hourly.** Hourly caps your income at your calendar and invites procurement haggling.
 - **Two-instructor delivery is the premium justification** — the room gets the technologist *and* the operator; don't discount it away by delivering solo to save cost.
@@ -39,7 +51,7 @@ Half-day, 4 blocks × 45–50 min, max 12 participants, boardroom not classroom.
 
 1. **What this technology actually is** — capability frontier as of *this month*, live demos on documents the client sent 48h ahead (their annual report, a real process doc); where it fails, hallucination economics, why "agentic" changes the cost equation. *(Toon leads)*
 2. **What it means for your P&L** — value-pool mapping for their sector; make/buy/wait decision framework; the honest ROI picture including the failure-rate headlines, and what separates the pilots that survive. *(both)*
-3. **Obligations & risk** — EU AI Act in 30 minutes for deployers: the AI-literacy duty (Art. 4, in force since Feb 2025), the Aug 2026 high-risk wave, what "sufficient AI literacy" evidence looks like; data protection, works-council (OR) dynamics, vendor lock-in traps. *(Eric leads, Toon supports)*
+3. **Obligations & risk** — EU AI Act in 30 minutes for deployers: the AI-literacy duty (Art. 4, applies since 2 Feb 2025, softened by the July 2026 Digital Omnibus to "support the development of" literacy; nationally enforced from 2 Aug 2026), high-risk obligations now landing Dec 2027 (Annex III) / Aug 2028 (Annex I), what good literacy evidence looks like per the AP's stappenplan; data protection, works-council (OR) dynamics, vendor lock-in traps. *(Eric leads, Toon supports)*
 4. **Your move** — structured opportunity-mapping canvas: rank 6–10 candidate use-cases from *their* business on value vs. feasibility; leave with 3 picks, an owner each, and a 90-day outline. *(Eric facilitates)*
 
 Deliverables: canvas photo-write-up within 48h, participant certificates + Art. 4 documentation (if pack purchased), 30-min follow-up call at week 4 (which is where offer 3 gets sold).
