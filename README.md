@@ -20,3 +20,4 @@ Sell senior, vendor-neutral AI capability-building to leadership teams (mastercl
 ## Status
 
 - **2026-07:** Idea validation completed (docs 01–06). Next: founder review → run the 90-day sprint.
+- **2026-07 (update):** Docs revised for Toon being between roles — treating the venture as a candidate main move: no employment gate; runway planning and Toon/Eric commitment asymmetry are now the first-order founder topics; Strong revenue scenario is capacity-feasible, making pipeline the only binding constraint.

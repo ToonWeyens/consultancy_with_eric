@@ -6,14 +6,15 @@
 
 Write down, together, one sentence answering: **are we building (a) a senior boutique consultancy that may spawn a product, or (b) a product company temporarily funded by services?**
 
-The answer changes almost every downstream choice — how much you invest in brand vs. reusable IP, whether you cap delivery days to protect build time, whether you take on retainers (great cash, worst product-time killer), and what "success at month 12" means. The recommended framing given your situation (both mid-career, both with existing income streams): **(a) with an explicit option on (b)** — run the consultancy deliberately as a *sensing instrument*, with contractual and calendar structures (below) that keep the product option real. Revisit the sentence at day 90.
+The answer changes almost every downstream choice — how much you invest in brand vs. reusable IP, whether you cap delivery days to protect build time, whether you take on retainers (great cash, worst product-time killer), and what "success at month 12" means. The recommended framing given your situation (Toon between roles and able to go deep — this is a candidate *main move*; Eric running ERM alongside): still **(a) with an explicit option on (b)** — services first, because demand evidence must precede product conviction — but the day-90 review should *genuinely reconsider* flipping to (b): a technical founder with full-time bandwidth is the one ingredient most services firms lack when a pain cluster emerges. Revisit the sentence at day 90.
 
 ## 1. Time & employment constraints — clear these first
 
-- [ ] **Toon — Anomalo employment contract.** Check the *nevenwerkzaamheden* (ancillary activities) clause. Since Aug 2022 Dutch law (implementation of EU Directive 2019/1152) bans blanket side-activity prohibitions — an employer needs an *objective justification* (e.g. direct competition, conflict of interest) **[verify]**. Exec AI training is adjacent to, not competing with, a data-quality software vendor, but: disclose in writing, get written consent, never use employer time/hardware/customer lists, and keep any product work far from Anomalo's domain (data-quality tooling) to avoid IP contamination.
-- [ ] **Toon — IP clause.** Employment contracts commonly assign inventions made during employment to the employer, sometimes broadly. Confirm scope before any *product* code is written **[verify — this one genuinely matters]**.
+- [ ] **Toon — former Anomalo contract (30-minute read).** No live employment constraint exists. Check only *surviving* clauses: confidentiality; any **concurrentiebeding / relatiebeding** (post-contract non-compete/non-solicit — must be in writing under Dutch law and is often unenforceable or narrow, but read it) **[verify]**; and the IP-assignment scope for work created *during* employment — don't reuse employer materials, demos, or customer lists; rebuild all demos clean-room.
+- [ ] **Toon — runway & income plan (this replaces the employment gate as the #1 item).** Write down monthly personal burn, months of savings, and the floor. If receiving WW: check the **UWV startersregeling** (a ~26-week startersperiode in which you may work in your own business at a reduced benefit; requires UWV permission and has specific rules) **[verify with UWV *before* registering anything at KvK — sequencing matters for benefit rights]**. Set the side-revenue policy: interim/fractional data-AI work capped at ~2 days/week, selected to feed the pain log and portfolio — never at the expense of sprint commitments, and never as an excuse to discount venture pricing.
+- [ ] **Toon — the "next move" framing.** Treat the 90-day sprint as the real evaluation of this move: full attention, honest gates. Keep one alternative path (employment/interim market) warm in parallel — decide at day 90 by evidence, not by drift.
 - [ ] **Eric — ERM Consulting boundary.** Decide explicitly: is the new venture a *separate co-owned brand/entity* (recommended: clean 50/50 cap table, no legacy positioning as "sales-enablement agency"), or an offering under ERM (faster, but Toon builds equity in nothing and the product option muddies)? Define which client types remain ERM-only.
-- [ ] **Time commitment, in writing.** E.g. "each founder commits ≥1.5 days/week through day 90, then we re-decide." Mismatched *actual* hours is the #1 silent killer of 50/50 partnerships.
+- [ ] **Time commitment, in writing — asymmetric is fine, unwritten is not.** E.g. "Toon ≥3 days/week, Eric ≥1.5 days/week through day 90, then we re-decide." The asymmetry gets compensated in cash (§3.8), not equity. Mismatched *unspoken* expectations are the #1 silent killer of 50/50 partnerships.
 
 ## 2. Legal form — recommended path
 
@@ -29,14 +30,14 @@ The answer changes almost every downstream choice — how much you invest in bra
 
 ## 3. Founders' agreement — the 10 clauses that matter
 
-1. **Equity 50/50** — fine *with* the protections below; without them, 50/50 is the most fragile structure there is.
+1. **Equity 50/50** — fine *with* the protections below; without them, 50/50 is the most fragile structure there is. Handle the time asymmetry with cash (clause 8), never by renegotiating equity mid-venture — that conversation is poison.
 2. **Reverse vesting**, 3–4 years, 1-year cliff, even for a services company — it's cheap insurance for the day this becomes a product company (investors will demand it retroactively anyway, on worse terms).
 3. **Roles**: Toon — content, technical delivery, demos, product exploration. Eric — commercial pipeline, key accounts, facilitation, operations. Both deliver training. Put it on paper; revisit quarterly.
 4. **Deadlock mechanism** for 50/50: escalation ladder (48h cool-off → structured session with named mediator → pre-agreed buy-out formula). Avoid casual shotgun clauses — they favor the richer founder.
 5. **IP assignment**: *everything* created for the venture (curriculum, templates, scan tools, pain-log insights, prototypes) belongs to the company, not the individuals — including work done before incorporation (catch-up assignment at founding).
 6. **Side-activity perimeter**: ERM's sales-enablement practice continues; Anomalo employment continues; define the non-compete perimeter between those and the venture in one paragraph.
 7. **Client contract standards** (annex): every engagement contract licenses deliverables to the client but **retains company ownership of methods/materials + the right to reuse anonymized, aggregated insights** — without this clause the training→product flywheel is legally dead on arrival. Include standard NDA language that carves this out.
-8. **Cash policy**: salaries/management fees low until €X cumulative revenue; then formula. Personal runway assumptions stated explicitly.
+8. **Cash policy**: a management fee per *delivered founder-day* from the first paid engagement — this prices the Toon/Eric time asymmetry without touching equity. Beyond fees, retain profits until a €X buffer, then distribute by formula. Personal runway assumptions stated explicitly, including Toon's burn rate, the side-revenue cap, and the trigger for dropping side-work (e.g. 2 consecutive months at Base run-rate).
 9. **Leaver terms**: good/bad leaver definitions and what happens to unvested equity and client relationships.
 10. **The identity sentence from §0**, verbatim, plus the day-90 go/no-go criteria (see `04-validation-sprint-90-days.md`) — so the decision to continue/kill/pivot is pre-agreed, not renegotiated under emotion.
 
@@ -52,5 +53,5 @@ The answer changes almost every downstream choice — how much you invest in bra
 ## 5. Red flags to pre-agree as kill/pause triggers
 
 - A founder's available hours drop below the written commitment for >4 consecutive weeks → pause-and-renegotiate conversation, not silent drift
-- Anomalo (or a future employer) objects formally → product work stops until cleared
+- An interim client's or future employer's contract would conflict with venture work or IP → resolve *before* signing it, not after; venture IP stays in the venture
 - Day-90 gates missed (see sprint doc) → structured decision: pivot positioning, reduce ambition to side-practice, or park cleanly

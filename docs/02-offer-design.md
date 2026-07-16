@@ -44,6 +44,7 @@ Design rules:
 - **Two-instructor delivery is the premium justification** — the room gets the technologist *and* the operator; don't discount it away by delivering solo to save cost.
 - **Founding-client discount ≤20%, never free**, always in exchange for a named case study/testimonial. Free pilots validate nothing (see interview guide: budget evidence is the point).
 - Every offer ends with a natural next step up the ladder (0→1→2/3→4). Track ladder-conversion rate from day one; it is the core health metric of the business *and* of the product-discovery flywheel.
+- **Fractional advisory (offer 4) is the early anchor-revenue play** now that Toon has full-time bandwidth: one €4–6k/month retainer covers a founder's personal burn and buys the deepest workflow visibility of any offer. Two caps to respect: total retainer load ≤2 days/week (a 3-day/week retainer is a disguised job and kills the venture), and every retainer must include the anonymized-insight reuse clause (`06` §3.7) or it feeds the flywheel nothing.
 
 ## Boardroom Masterclass — module outline (v0.1)
 

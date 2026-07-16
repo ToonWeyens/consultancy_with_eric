@@ -6,7 +6,7 @@
 
 This business needs ~€2.5k of cash to validate and essentially no capital to run. The scarce resource is **founder-days**. Model everything in founder-days (fd) and judge every offer on **€ revenue per founder-day consumed** (all-in: sales effort + prep + delivery + follow-up).
 
-Assumed availability (side-start): **1.5–2 days/week per founder** ≈ 140–185 fd/year combined (46 working weeks). A fixed ~50 fd/year baseline goes to marketing, content refresh, admin, and the weekly founder session — before any client work.
+Assumed availability (updated — Toon is between roles and treating this as a candidate main move): **Toon ~3.5–4 days/week, Eric ~1.5–2 days/week alongside ERM** ≈ 230–275 fd/year combined (46 working weeks). A fixed ~50 fd/year baseline goes to marketing, content refresh, admin, and the weekly founder session — before any client work. With this capacity, **every scenario below fits the calendar; the binding constraint is demand**, which is exactly what the sprint gates in `04-validation-sprint-90-days.md` test.
 
 ## 2. Cost per engagement (all-in founder-days)
 
@@ -42,8 +42,8 @@ Reading this table:
 
 Three honest observations:
 
-1. **The Base case does not fit in 1.5 days/week.** It needs ~2 days/week/founder sustained. Either commit that time, or accept Conservative-case economics in year 1. This is the founders'-agreement conversation, with numbers.
-2. **The Strong case is a full pivot-to-main-gig signal** — ~3 days/week each means ERM's other work and/or employment must shrink. Good problem, but pre-agree what triggers that decision (e.g. 2 consecutive quarters at Strong run-rate).
+1. **Capacity is no longer the binding constraint — demand is.** At Toon 3.5–4 d/wk + Eric 1.5–2 d/wk, even the Strong case fits the calendar (the "days/week/founder" row reads as an *average*; in practice Toon carries the delivery load and Eric the pipeline). What the founders'-agreement conversation must settle is the asymmetry itself: pay for delivered days via management fees, keep equity 50/50 with vesting, and put Eric's committed floor in writing — the win-rate math below assumes his network is actively worked.
+2. **Income timing beats income total.** Base-case €180k does not arrive linearly — expect €20–50k in the first ~6 months while the ladder fills. Toon's personal burn must be covered by runway or by capped side-revenue (≤2 days/week of interim/fractional data-AI work, chosen so it feeds the pain log and portfolio), never by discounting the offer. Pre-agree the trigger to drop side-work entirely: e.g. 2 consecutive months at Base run-rate.
 3. **Win-rate reality check:** Base needs ~14 masterclasses won. At a 25% win rate from qualified conversation → booking, that's ~56 qualified conversations ≈ 5/month. The 60-account list and 2 briefings/quarter in `04-validation-sprint-90-days.md` are sized to feed exactly this.
 
 ## 4. The ceiling — and why the product option exists
@@ -54,5 +54,5 @@ Two senior people selling their own days hit a hard ceiling around **€400–60
 
 - **Price −30%** (won on discounting): revenue €180k → ~€130k while fd stays ~flat → €/fd falls under €900, worse than freelancing. *Discipline on price beats volume; walk away rather than discount past the founding-client rate.*
 - **Win rate 25% → 15%**: sales fd per booking rises ~60%; Base becomes ~€140k at ~2.2 d/wk. *Mitigate by selling through briefings (1-to-many) and referral gates in every engagement.*
-- **One founder drops to 1 day/week**: capacity → Conservative regardless of demand. *Time commitment is the binding covenant, not revenue targets.*
+- **Eric's available days drop below ~1.5/week** (ERM demand spikes): delivery survives (Toon-led), but pipeline velocity roughly halves — his network and facilitation are the top-of-funnel. *The written floor + weekly scoreboard (gate G5) exist for exactly this.*
 - **Subsidy tailwind (upside, with fine print):** SLIM funds the *design* of learning programs (external consultants eligible) — not course fees — and sector O&O-fondsen reimburse training in specific CAOs (e.g. €1,500/employee in metaal & techniek). Where a client's sector fund applies, effective price resistance drops in exactly the segment (MKB) where it's highest; structure MKB deals as "learning-program design + delivery" to capture the SLIM-eligible part (see `02-offer-design.md`).

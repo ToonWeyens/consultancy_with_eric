@@ -14,11 +14,11 @@
 2. **As a product-discovery engine: plausible, but it fails by default.** The literature and case evidence are unambiguous: consulting revenue eats product time, and classroom conversations surface symptoms, not buildable workflow pain. It works only with deliberate machinery — sprint-type offers that get you into real workflows, contractual rights to reuse anonymized insights, a disciplined pain log, and pre-agreed build triggers. That machinery is specified in docs `02`, `04`, `05`, `06`. Xebia (Utrecht-area) is the local existence proof that Dutch consultancies can spin out products (XebiaLabs, StackState, Instruqt); Mailchimp and 37signals show the endgame usually requires eventually *killing* the services arm.
 
 3. **Three conditions to clear before calling it a company:**
-   - **Time, in writing.** The base case needs ~2 days/week per founder, sustained. Mismatched actual hours is the #1 silent killer of 50/50 partnerships — and Toon's Anomalo employment contract (side-activities + IP clauses) must be cleared first.
+   - **Runway and asymmetry, in writing.** Toon is between roles and can go deep (3–4 days/week); Eric runs ERM alongside. That asymmetry is fine — *if* it's priced (management fee per delivered founder-day, equity untouched at 50/50 with vesting) and Toon's personal runway (≥6 months of burn) is planned so the venture never has to discount out of desperation. Mismatched *unspoken* expectations are the #1 killer of 50/50 partnerships.
    - **Refuse the commodity tier.** €200–950 "AI voor managers" days, prompt workshops, e-learning — that market is crowded, collapsing in price, and partially free (OpenAI/Anthropic/Microsoft/Google academies, Nationale AI-cursus). Sell only decision-level, in-company, customized work.
    - **Run the flywheel mechanically, not as a vibe.** Pain log after every engagement, weekly synthesis, build nothing until the same pain appears ≥3× with a budget owner, and test willingness to *prepay* before writing code.
 
-4. **What would change this verdict to NO:** failing the 90-day gates in `04-validation-sprint-90-days.md` (especially <3 paid engagements or chronic founder-hours slippage), or Anomalo blocking Toon's participation.
+4. **What would change this verdict to NO:** failing the 90-day gates in `04-validation-sprint-90-days.md` (especially <3 paid engagements or a chronically unworked pipeline), or a runway shortfall that forces desperation pricing — in that case bridge with capped interim/fractional work rather than discounting the offer, or park cleanly.
 
 One honest caveat on method: this environment's network policy allowed search-snippet research only (hundreds of targeted searches across four parallel workstreams, English and Dutch). Load-bearing claims carry sources below; a handful of prices may lag current rate cards — spot-check any number before quoting it to a client.
 
@@ -40,7 +40,7 @@ This is a known, respectable pattern (Rob Walling's "stair-step" bootstrapping; 
 | | Toon Weyens | Eric Rodriguez Martin |
 |---|---|---|
 | Public profile | [toonweyens.github.io/cv](https://toonweyens.github.io/cv) | [ermconsulting.net](https://www.ermconsulting.net/) |
-| Credibility core | PhD applied physics (TU/e + UC3M), EPS Plasma Physics PhD award; ITER Monaco postdoc fellow; MathWorks industrial data science consultant; now senior sales engineer at Anomalo (data-quality platform) ([ResearchGate](https://www.researchgate.net/profile/Toon-Weyens), [The Org](https://theorg.com/org/anomalo/org-chart/toon-weyens)) | Founder, ERM Consulting — independent sales-enablement agency; 17+ years in NL; life-sciences/biotech, B2B scale-ups, global expansion ([About](https://www.ermconsulting.net/about-us/)) |
+| Credibility core | PhD applied physics (TU/e + UC3M), EPS Plasma Physics PhD award; ITER Monaco postdoc fellow; MathWorks industrial data science consultant; most recently senior sales engineer at Anomalo (data-quality platform) — **currently between roles, evaluating the next move** ([ResearchGate](https://www.researchgate.net/profile/Toon-Weyens), [The Org](https://theorg.com/org/anomalo/org-chart/toon-weyens)) | Founder, ERM Consulting — independent sales-enablement agency; 17+ years in NL; life-sciences/biotech, B2B scale-ups, global expansion ([About](https://www.ermconsulting.net/about-us/)) |
 | What the room buys | "PhD who has actually sold and implemented data platforms into enterprises" — technical authority that survives hard questions | "Operator who has built commercial capability inside companies like yours" — management legitimacy, facilitation, enterprise sales craft |
 | Sales role | Demo-led credibility; technical qualification | Pipeline, relationships, closing; life-sciences network |
 
@@ -50,7 +50,8 @@ This is a known, respectable pattern (Rob Walling's "stair-step" bootstrapping; 
 - **Toon's visible genAI-era portfolio.** The public profile reads data science/data quality, not LLM/agentic practice. Fix cheaply and fast: 6–8 published demo-led LinkedIn posts, one open "AI opportunity canvas" artifact, one talk at a regional event (Utrecht AI Event, AIC4NL congres). The credential is real; the *shelf* needs stocking.
 - **Dutch-language delivery.** ERM's site works "in English or Spanish"; the market gap analysis (§4) shows Dutch-first exec-strategy depth is underserved. Decide explicitly who delivers in Dutch and whether the flagship runs NL/EN.
 - **Neither founder has run a product company.** Not disqualifying for the services phase; it becomes relevant at the build trigger — plan for a technical co-builder or very narrow first product scope.
-- **Employment/entity constraints:** Anomalo side-activities + IP clauses (Dutch law since Aug 2022 requires objective justification to block side work — [HR Praktijk](https://www.hrpraktijk.nl/juridisch/arbeidsovereenkomst/verbod-nevenwerkzaamheden-straks-enkel-toegestaan-met-rechtvaardigingsgrond/), but conflict-of-interest is such a ground; disclose and get written consent). Eric: define the ERM/new-venture boundary. Details in `06-founder-setup-checklist.md`.
+- **Contract & entity hygiene (lightened):** with Toon between roles there is no live employment constraint — only a 30-minute check of *surviving* clauses in the former Anomalo contract (confidentiality, any concurrentie-/relatiebeding, IP scope of work created during employment; rebuild all demos clean-room). Eric: define the ERM/new-venture boundary. Details in `06-founder-setup-checklist.md`.
+- **Income pressure replaces the employment constraint.** A founder without salary needs an explicit runway plan (§9) — the failure mode is no longer hours, it's *desperation pricing* and grabbing off-strategy work when the pipeline is slow. The flip side: full-time availability makes the Strong scenario capacity-feasible (§5) and removes the "part-time firm" signal problem that enterprise buyers sniff out.
 
 ---
 
@@ -120,7 +121,7 @@ Benchmarks (NL, 2025–2026): senior freelance AI consultants €90–150/h ([Kn
 
 The sector's shape fits a 2-person entry: of 33,532 KvK-registered training companies only 4,928 have employees, and 79.6% of those have 2–10 people ([SEO Marktmonitor](https://www.seo.nl/wp-content/uploads/2024/02/2023-75-Marktmonitor-private-opleiders.pdf)) — this is a micro-boutique industry where two credible seniors are a normal-sized player, and average turnover of training firms *with* staff is €1.15M ([NRTO](https://www.nrto.nl/branche-functiegerichte-opleidingen/private-markt-beroepsopleidingen-groeit/)).
 
-The full capacity model is in `03-unit-economics.md`. Summary: **Conservative €72k / Base €180k / Strong €329k** in year 1, at ~1.2 / ~1.9 / ~2.8 days/week per founder respectively; ~85%+ gross margin; the leadership-program format earns ~€2,000 per founder-day all-in, roughly double the masterclass door-opener. Two seniors selling their own days cap out around **€350–700k/yr** — the documented ceiling that makes the product option strategic rather than decorative.
+The full capacity model is in `03-unit-economics.md`. Summary: **Conservative €72k / Base €180k / Strong €329k** in year 1; ~85%+ gross margin; the leadership-program format earns ~€2,000 per founder-day all-in, roughly double the masterclass door-opener. With Toon between roles (3.5–4 days/week available) plus Eric alongside ERM (~1.5–2), **even the Strong case fits the calendar — the binding constraint is now purely pipeline**, which is what the sprint gates test. Revenue arrives back-loaded (expect €20–50k in the first 6 months), so income *timing*, not income total, is the planning problem. Two seniors selling their own days still cap out around **€350–700k/yr** — the documented ceiling that makes the product option strategic rather than decorative.
 
 ---
 
@@ -166,10 +167,10 @@ The full capacity model is in `03-unit-economics.md`. Summary: **Conservative �
 
 | # | Risk | Severity | Mitigation (doc) |
 |---|---|---|---|
-| 1 | **Founder-hours drift** (both have day jobs/businesses) | High — the #1 killer | Written commitment + weekly scoreboard + gate G5 (`04`, `06`) |
+| 1 | **Commitment asymmetry** (Toon near-full-time, Eric alongside ERM) breeding resentment or a stalled pipeline | High — the #1 killer | Price the asymmetry: per-day management fees, 50/50 equity with vesting, Eric's committed floor in writing + weekly scoreboard + gate G5 (`04`, `06`) |
 | 2 | **Commoditization pull** — price-anchoring to €750–3,000 group days; free academies below | High | Refuse the tier; per-seat framing vs business schools; decision-level only (`02`) |
 | 3 | **Compliance pitch stales** — Art. 4 softened July 2026; AP counter-markets paid courses | Medium-high | Compliance = attach-pack, never headline; strategy/ROI = headline (`02`) |
-| 4 | **Anomalo employment conflict** (side-activities, IP) | High if ignored, low if cleared | Written consent before launch; product work far from data-quality domain (`06`) |
+| 4 | **Income pressure → desperation pricing** (no salary income for Toon; year-1 revenue back-loaded) | High if unplanned | ≥6-month runway plan; WW-startersregeling check; side-revenue capped at ~2 d/wk and chosen to feed the pain log; hard pricing floor (`06`, `02`) |
 | 5 | **Sales cycle reality** — corporate L&D 3–9 months; MKB faster but smaller | Medium | Ladder starts at €3.5–5k impulse-sized entry; briefings as 1-to-many top-of-funnel (`02`, `04`) |
 | 6 | **Curriculum decay** — every major model refreshed within months | Medium (also a moat) | Quarterly refresh sprint; version-stamped decks; "current to the month" as sold property (`02`) |
 | 7 | **Flywheel produces nothing** — pains are all one-off | Medium | Gate G6 honest exit: continue as excellent consultancy, re-examine at month 9 (`04`) |
@@ -182,12 +183,12 @@ The full capacity model is in `03-unit-economics.md`. Summary: **Conservative �
 ## 9. Conditions, and what to do first
 
 **The verdict is GO if, and only if:**
-1. Anomalo clears Toon's participation in writing (start this week — it gates everything);
-2. Both founders sign the working agreement with time commitments and the day-90 gates;
+1. Toon's runway math is done and survivable (≥6 months of personal burn covered, including a WW-startersregeling check if applicable) — so pricing discipline survives contact with a slow month;
+2. Both founders sign the working agreement with *asymmetric* time commitments made explicit (e.g. Toon ≥3 d/wk, Eric ≥1.5 d/wk) and the day-90 gates;
 3. The first three sales conversations target the sharpened position (mid-market exec tier + life-sciences wedge), not generic AI workshops.
 
 **First 14 days (from `04-validation-sprint-90-days.md`):**
-- Anomalo conversation + ERM boundary decision (`06` §1)
+- Runway plan + post-employment clause check (old Anomalo contract) + ERM boundary decision (`06` §1)
 - Working agreement v0 signed (`06` §3)
 - 60-account target list; 12 discovery interviews booked (`05`)
 - One-pager + name + site stub; masterclass v0.1 skeleton (`02`)

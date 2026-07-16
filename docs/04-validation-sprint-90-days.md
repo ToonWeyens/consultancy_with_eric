@@ -9,14 +9,16 @@
 - Write the positioning one-pager (from `02-offer-design.md`); pick working name; 1-page website with a single CTA (book an exec briefing).
 - Founders' working agreement v0: time commitments, roles, IP, the identity sentence, these go/no-go gates — signed by both (see `06-founder-setup-checklist.md`).
 - Build target list of 60 named accounts: 25 from Eric's network (life sciences + B2B scale-ups), 20 mid-size Utrecht/Randstad companies, 15 corporates with L&D buyers. For each: named person, warm-path score.
-- Draft masterclass v0.1 (deck skeleton + 2 demos only — don't gold-plate; you will rebuild it after the first delivery anyway).
-- Book 2 free exec briefings as stage time: one via a business network (VNO-NCW Midden / KvK / ondernemersvereniging), one self-hosted breakfast for Eric's contacts.
+- Draft masterclass v0.1 (deck skeleton + 2 demos only — don't gold-plate; you will rebuild it after the first delivery anyway). Demos rebuilt clean-room, no former-employer material.
+- Toon: publish the first 3 demo-led LinkedIn posts — the visible genAI portfolio starts in week 1, not after the first sale.
+- Book 2–3 free exec briefings as stage time: one via a business network (VNO-NCW Midden / KvK / ondernemersvereniging), one self-hosted breakfast for Eric's contacts.
+- Toon: runway plan written (burn, months, floor, WW-startersregeling check per `06` §1).
 
-**Exit criteria:** 60-account list live, ≥12 discovery interviews scheduled, briefing dates in calendar.
+**Exit criteria:** 60-account list live, ≥12 discovery interviews scheduled, briefing dates in calendar, runway plan on paper.
 
 ## Phase 2 — Listen & sell (weeks 3–8)
 
-- Execute 15–20 discovery interviews per `05-discovery-interview-guide.md`; log and score every one; Friday pain-log synthesis (45 min, together).
+- Execute 20–30 discovery interviews per `05-discovery-interview-guide.md` (Toon's availability allows the high end — use it); log and score every one; Friday pain-log synthesis (45 min, together).
 - Deliver the 2 briefings; collect ratings + follow-up meetings booked (target ≥30% of the room).
 - From interview #8 onward, offer the paid pilot: founding-client masterclass at ~20% off list, max 3 slots, case-study rights included.
 - LinkedIn cadence: 2 posts/week each (Toon: demo/technical-insight posts; Eric: leadership/decision posts). This is pipeline infrastructure, not vanity — measure inbound conversations started.
@@ -39,7 +41,7 @@
 | G2 | Interviews scoring ≥8/12 (pain+budget+authority+urgency) | ≥6 of 20 | 3–5 | <3 |
 | G3 | Briefing-room conversion (follow-up meetings / attendees) | ≥30% | 15–30% | <15% |
 | G4 | Ladder signal: pilot clients asking for follow-up unprompted | ≥2 of 3 | 1 | 0 |
-| G5 | Founder sustainability: both hit committed hours ≥10 of 13 weeks | yes | one founder slipped | chronic slippage |
+| G5 | Founder sustainability: both hit their *own* committed floor (asymmetric: e.g. Toon ≥3 d/wk, Eric ≥1.5 d/wk) ≥10 of 13 weeks | yes | one founder slipped | chronic slippage |
 | G6 | Flywheel signal: pain clusters with ≥3 companies + budget owner | ≥1 | patterns forming | pains are all one-off/company-specific |
 
 **Decision rules:**
@@ -56,4 +58,4 @@
 
 ## Budget for the whole sprint
 
-≤ €2,500 out of pocket: domain/site (€200), design polish (€500), breakfast venue+catering ×2 (€800), travel (€300), contract review hour (€400), buffer. Plus the real cost: ~1.5 days/week per founder for 13 weeks. If the gates come back green, the sprint will have roughly paid for itself via G1.
+≤ €2,500 out of pocket: domain/site (€200), design polish (€500), breakfast venue+catering ×2 (€800), travel (€300), contract review hour (€400), buffer. Plus the real cost: ~3–4 days/week from Toon and ~1.5 from Eric for 13 weeks. For Toon this sprint *is* the evaluation of the next career move — run it with that seriousness, and keep the alternative path (employment/interim market) warm in parallel so day-90 is a choice, not a sunk-cost slide. If the gates come back green, the sprint will have roughly paid for itself via G1.
